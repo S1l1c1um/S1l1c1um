@@ -5,14 +5,19 @@ I am a fourth-year Applied Mathematics and Computer Science student at Yaroslavl
 ## Skills
 
 - **Languages:** Python, C++, Java, C#, SQL, Assembler
+- **Data and ML:** pandas, NumPy, scikit-learn, matplotlib, seaborn
 - **Front-end and mobile:** HTML/CSS, Flutter, Android (Kotlin)
-- **Tools:** Git, data analysis
+- **Databases:** MS SQL Server (stored procedures, triggers, transactions)
+- **Tools:** Git, Jupyter
 - **Spoken languages:** Russian (native), English (B2)
 
 ## Projects
 
-- [deadline-tracker](https://github.com/S1l1c1um/deadline-tracker): REST API server and Android client
+- [spaceship-titanic](https://github.com/S1l1c1um/spaceship-titanic): classification with scikit-learn pipelines, feature engineering and gradient boosting (Kaggle)
+- [Books](https://github.com/S1l1c1um/Books): Flutter app for searching and managing a book collection
+- [deadline-tracker](https://github.com/S1l1c1um/deadline-tracker): Spring Boot REST API and Android client
 - [photoframe-android](https://github.com/S1l1c1um/photoframe-android): Android app with camera, face detection and notifications
+- [Bd_labss](https://github.com/S1l1c1um/Bd_labss): database design and SQL coursework (MS SQL Server)
 
 ## Contact
 
