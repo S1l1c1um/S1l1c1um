@@ -1,14 +1,20 @@
-# Привет, меня зовут Баикин Эдуард
+# Hi, my name is Eduard Baikin
 
-Разрабатываю приложения под Android на Kotlin и серверную часть на Java / Spring Boot.
+I am a fourth-year Applied Mathematics and Computer Science student at Yaroslavl State University (P.G. Demidov). I enjoy working with data and building interfaces, and I am looking for a role in front-end development, QA or data analysis. Open to remote work and relocation.
 
-## Проекты
+## Skills
 
-- [**Deadline Tracker**](https://github.com/S1l1c1um/deadline-tracker): Android-клиент (Kotlin, MVVM, Retrofit) и REST API (Spring Boot, JPA, H2)
-- [**PhotoFrame**](https://github.com/S1l1c1um/photoframe-android): камера, MediaStore, уведомления и поиск лица нейросетью ML Kit
+- **Languages:** Python, C++, Java, C#, SQL, Assembler
+- **Front-end and mobile:** HTML/CSS, Flutter, Android (Kotlin)
+- **Tools:** Git, data analysis
+- **Spoken languages:** Russian (native), English (B2)
 
-## Стек
+## Projects
 
-Kotlin · Java · Android · Spring Boot · Retrofit · Coroutines · ML Kit · Gradle · Git
+- [deadline-tracker](https://github.com/S1l1c1um/deadline-tracker): REST API server and Android client
+- [photoframe-android](https://github.com/S1l1c1um/photoframe-android): Android app with camera, face detection and notifications
 
-<!-- edikbaikin@gmail.com -->
+## Contact
+
+- Email: edikbaikin@gmail.com
+- Telegram: [@s1l1c1um](https://t.me/s1l1c1um)
